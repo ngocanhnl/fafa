@@ -1,6 +1,6 @@
 ## Medical Platform (Flask + MySQL + Bootstrap 5)
 
-### 1) Project structure
+### 1) Project structuresdffsfd
 
 ```
 /app
